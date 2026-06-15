@@ -6,33 +6,6 @@ import PageHero from "@/components/PageHero";
 
 /* ── Data ─────────────────────────────────────────────────── */
 
-const board = [
-    {
-        name: "Robert J. Harrington",
-        role: "Chairman of the Board",
-        bio: "A 30-year veteran of the US construction industry, Robert has overseen over $2 billion in commercial and residential developments across the Eastern Seaboard. He brings strategic oversight and investor confidence to every Prime Edge initiative.",
-        initials: "RH",
-    },
-    {
-        name: "Margaret L. Thornton",
-        role: "Non-Executive Director",
-        bio: "Former VP of Real Estate at a Fortune 500 firm, Margaret provides governance expertise and market intelligence that shapes Prime Edge's growth strategy across key metropolitan markets.",
-        initials: "MT",
-    },
-    {
-        name: "David A. Castellano",
-        role: "Non-Executive Director",
-        bio: "A licensed architect and urban planner, David has advised on major mixed-use developments in New York, Chicago, and Atlanta. His design philosophy underpins Prime Edge's commitment to spatial excellence.",
-        initials: "DC",
-    },
-    {
-        name: "Priya S. Nair",
-        role: "Independent Director",
-        bio: "With a background in sustainable construction and green building certification, Priya champions Prime Edge's environmental responsibility programme and ESG reporting framework.",
-        initials: "PN",
-    },
-];
-
 const leadership = [
     {
         name: "Randolph Wayne Flowers",
@@ -105,21 +78,6 @@ export default function TeamContent() {
                     { label: "Our Team" },
                 ]}
             />
-
-            {/* ── Board of Directors ── */}
-            <section className="py-20">
-                <div className="container mx-auto px-6">
-                    <SectionHeader eyebrow="Governance" title="Board of Directors" />
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                        {board.map((member, i) => (
-                            <MemberCard key={member.name} member={member} index={i} accent />
-                        ))}
-                    </div>
-                </div>
-            </section>
-
-            {/* Divider */}
-            <div className="h-px bg-primary/8 mx-auto" style={{ maxWidth: 1200 }} />
 
             {/* ── Management Team ── */}
             <section className="py-20">

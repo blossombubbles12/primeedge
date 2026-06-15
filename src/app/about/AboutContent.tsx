@@ -32,7 +32,7 @@ const ceo = {
     name: "Randolph Wayne Flowers",
     role: "Founder & Chief Executive Officer",
     bio: "Randolph Wayne Flowers is the visionary founder and CEO of Prime Edge Interiors & Construction. With over 20 years of experience in the construction and interior design industry, Randolph has led the company from its inception to become a trusted name in premium construction and design. His commitment to excellence, integrity, and innovative solutions drives Prime Edge's mission to transform spaces and exceed client expectations. Randolph's leadership philosophy centers on building lasting relationships, maintaining the highest quality standards, and fostering a culture of continuous improvement.",
-    image: "/public/ceo-about-us.jpg",
+    image: "/ceo-about-us.jpeg",
 };
 
 const teamMembers = [
