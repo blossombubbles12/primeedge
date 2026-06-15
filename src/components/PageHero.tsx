@@ -47,21 +47,21 @@ export default function PageHero({ title, subtitle, page = "default", image, bre
             <div className="absolute bottom-0 left-0 right-0 h-[3px] bg-gradient-to-r from-transparent via-secondary to-transparent opacity-60" />
 
             {/* Content */}
-            <div className="relative z-10 container mx-auto pb-12 pt-16">
+            <div className="relative z-10 container mx-auto pb-12 pt-16 px-4 sm:px-6">
                 {/* Breadcrumb */}
-                <nav aria-label="Breadcrumb" className="flex items-center gap-2 mb-5">
+                <nav aria-label="Breadcrumb" className="flex items-center gap-2 mb-5 flex-wrap">
                     {crumbs.map((c, i) => (
                         <span key={i} className="flex items-center gap-2">
-                            {i > 0 && <span className="text-secondary/50 text-xs">›</span>}
+                            {i > 0 && <span className="text-secondary/50 text-xs shrink-0">›</span>}
                             {c.href ? (
                                 <Link
                                     href={c.href}
-                                    className="text-accent/60 hover:text-secondary text-xs uppercase tracking-[0.15em] transition-colors"
+                                    className="text-accent/60 hover:text-secondary text-[10px] sm:text-xs uppercase tracking-[0.15em] transition-colors whitespace-nowrap"
                                 >
                                     {c.label}
                                 </Link>
                             ) : (
-                                <span className="text-secondary text-xs uppercase tracking-[0.15em]">{c.label}</span>
+                                <span className="text-secondary text-[10px] sm:text-xs uppercase tracking-[0.15em] truncate max-w-[160px] sm:max-w-none">{c.label}</span>
                             )}
                         </span>
                     ))}
@@ -71,15 +71,15 @@ export default function PageHero({ title, subtitle, page = "default", image, bre
                 <div className="w-10 h-[2px] bg-secondary mb-5" />
 
                 {/* Title */}
-                <h1 className="font-heading font-bold text-white leading-tight mb-4"
-                    style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)" }}>
+                <h1 className="font-heading font-bold text-white leading-tight mb-4 break-words"
+                    style={{ fontSize: "clamp(1.6rem, 6vw, 3.5rem)" }}>
                     {title}
                 </h1>
 
                 {/* Optional subtitle */}
                 {subtitle && (
-                    <p className="text-accent/70 leading-relaxed max-w-xl"
-                       style={{ fontSize: "clamp(0.9rem, 1.5vw, 1.1rem)" }}>
+                    <p className="text-accent/70 leading-relaxed max-w-xl break-words"
+                       style={{ fontSize: "clamp(0.8rem, 2.5vw, 1.1rem)" }}>
                         {subtitle}
                     </p>
                 )}

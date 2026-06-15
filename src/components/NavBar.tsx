@@ -48,7 +48,7 @@ export default function NavBar() {
                     </Link>
 
                     {/* Desktop nav */}
-                    <nav className="hidden md:flex items-center gap-8">
+                    <nav className="hidden md:flex items-center gap-6 lg:gap-9">
 
                         {/* About dropdown */}
                         <div ref={aboutRef} className="relative">
@@ -227,9 +227,9 @@ export default function NavBar() {
             </AnimatePresence>
 
             <style jsx global>{`
-                .nav-link{font-size:.7rem;font-weight:500;text-transform:uppercase;letter-spacing:.15em;color:rgba(31,41,55,.7);transition:color .2s}
+                .nav-link{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.18em;color:#1F2937;transition:color .2s}
                 .nav-link:hover{color:#C9A227}
-                .mobile-link{display:block;padding:1rem 0;font-size:1.4rem;font-weight:700;color:rgba(31,41,55,.8);border-bottom:1px solid rgba(31,41,55,.06);transition:color .2s}
+                .mobile-link{display:block;padding:1rem 0;font-size:1.4rem;font-weight:700;color:#1F2937;border-bottom:1px solid rgba(31,41,55,.06);transition:color .2s}
                 .mobile-link:hover{color:#C9A227}
                 .mobile-link-sm{display:block;padding:.6rem 0;font-size:.875rem;color:rgba(31,41,55,.65);transition:color .2s}
                 .mobile-link-sm:hover{color:#C9A227}
