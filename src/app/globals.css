@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* ─── Design tokens ──────────────────────────────────────── */
+@theme inline {
+  --color-primary: #1F2937;
+  --color-secondary: #C9A227;
+  --color-accent: #F8F5F0;
+  --color-background: #FFFFFF;
+  --color-text: #111827;
+  --color-success: #10B981;
+
+  --font-heading: var(--font-poppins);
+  --font-body: var(--font-inter);
+}
+
+/* ─── Body ───────────────────────────────────────────────── */
+body {
+  background-color: #FFFFFF;
+  color: #111827;
+  font-family: var(--font-body, sans-serif);
+  font-size: 1rem;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Site wrapper — custom class Tailwind never touches ─── */
+/*
+  Use .site-wrapper instead of .container everywhere.
+  This gives us guaranteed 1200px max-width on desktop.
+*/
+.site-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .site-wrapper {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .site-wrapper {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* Also override .container for any Tailwind usage that slips through */
+.container {
+  max-width: 1200px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* ─── Typography ─────────────────────────────────────────── */
+h1, h2, h3, h4 {
+  font-family: var(--font-heading, sans-serif);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+p { line-height: 1.75; }
+
+/* ─── Decorative ─────────────────────────────────────────── */
+.bg-strip-pattern {
+  background-color: #1F2937;
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(201, 162, 39, 0.04) 0px,
+    rgba(201, 162, 39, 0.04) 1px,
+    transparent 1px,
+    transparent 30px
+  );
+}
