@@ -7,7 +7,7 @@ import { SERVICES } from "@/lib/services-data";
 
 export default function Services() {
     return (
-        <section className="py-32 bg-background">
+        <section className="py-16 sm:py-24 lg:py-32 bg-background">
             <div className="container mx-auto">
                 {/* Header row */}
                 <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
@@ -36,7 +36,7 @@ export default function Services() {
                         >
                             <Link
                                 href={`/services/${service.slug}`}
-                                className="group flex flex-col h-full bg-background p-10 hover:bg-accent transition-colors duration-300"
+                                className="group flex flex-col h-full bg-background p-6 sm:p-10 hover:bg-accent transition-colors duration-300"
                             >
                                 <div className="w-10 h-10 flex items-center justify-center text-secondary mb-7 group-hover:scale-110 transition-transform duration-300">
                                     <service.icon size={22} strokeWidth={1.5} />

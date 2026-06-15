@@ -20,11 +20,11 @@ export default function Footer() {
         <footer className="bg-primary">
             <div className="h-[2px] w-full bg-gradient-to-r from-transparent via-secondary to-transparent opacity-30" />
 
-            <div className="container mx-auto py-20">
-                <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
+            <div className="container mx-auto py-12 sm:py-16 lg:py-20">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 mb-12 lg:mb-16">
 
                     {/* Brand */}
-                    <div className="md:col-span-4">
+                    <div className="sm:col-span-2 lg:col-span-4">
                         <div className="flex items-center gap-2 mb-6">
                             <div className="w-1 h-7 bg-secondary" />
                             <span className="text-xl font-heading font-bold text-accent tracking-wide">Prime Edge</span>
@@ -42,7 +42,7 @@ export default function Footer() {
                     </div>
 
                     {/* Company */}
-                    <div className="md:col-span-2">
+                    <div className="lg:col-span-2">
                         <h4 className="text-[10px] font-semibold tracking-[0.25em] text-white/30 uppercase mb-6">Company</h4>
                         <ul className="space-y-3">
                             {companyLinks.map(link => (
@@ -54,7 +54,7 @@ export default function Footer() {
                     </div>
 
                     {/* Projects */}
-                    <div className="md:col-span-3">
+                    <div className="lg:col-span-3">
                         <h4 className="text-[10px] font-semibold tracking-[0.25em] text-white/30 uppercase mb-6">Projects</h4>
                         <ul className="space-y-3">
                             <li>
@@ -72,7 +72,7 @@ export default function Footer() {
                     </div>
 
                     {/* Contact */}
-                    <div className="md:col-span-3">
+                    <div className="sm:col-span-2 lg:col-span-3">
                         <h4 className="text-[10px] font-semibold tracking-[0.25em] text-white/30 uppercase mb-6">Get In Touch</h4>
                         <ul className="space-y-4">
                             <li>
@@ -107,11 +107,11 @@ export default function Footer() {
                 </div>
 
                 {/* Bottom bar */}
-                <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
-                    <p className="text-xs text-white/25">
+                <div className="pt-8 border-t border-white/5 flex flex-col items-center gap-3 md:flex-row md:justify-between">
+                    <p className="text-xs text-white/25 text-center md:text-left">
                         &copy; {new Date().getFullYear()} Prime Edge Interiors &amp; Construction. All rights reserved.
                     </p>
-                    <p className="text-xs text-white/20 tracking-widest uppercase">Building Spaces. Creating Experiences.</p>
+                    <p className="text-xs text-white/20 tracking-widest uppercase text-center">Building Spaces. Creating Experiences.</p>
                 </div>
             </div>
         </footer>

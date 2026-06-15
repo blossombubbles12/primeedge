@@ -23,7 +23,7 @@ export default function Hero() {
                 />
             </motion.div>
 
-            {/* Content — constrained to container width, left-aligned for premium feel */}
+            {/* Content */}
             <motion.div
                 style={{ opacity }}
                 className="relative z-20 w-full"
@@ -36,36 +36,36 @@ export default function Hero() {
                         className="max-w-3xl"
                     >
                         {/* Eyebrow */}
-                        <div className="flex items-center gap-4 mb-8">
-                            <div className="w-12 h-[1px] bg-secondary" />
-                            <span className="text-secondary text-xs font-medium tracking-[0.3em] uppercase">
+                        <div className="flex items-center gap-3 mb-5 sm:mb-8">
+                            <div className="w-8 sm:w-12 h-[1px] bg-secondary" />
+                            <span className="text-secondary text-[10px] sm:text-xs font-medium tracking-[0.2em] sm:tracking-[0.3em] uppercase">
                                 Premium Construction &amp; Interior Design
                             </span>
                         </div>
 
                         {/* Headline */}
-                        <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading font-bold text-white leading-[1.05] mb-8">
+                        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-bold text-white leading-[1.05] mb-5 sm:mb-8">
                             Building Spaces.<br />
                             <span className="text-secondary">Creating</span> Experiences.
                         </h1>
 
                         {/* Subheadline */}
-                        <p className="text-white/70 text-lg md:text-xl leading-relaxed mb-12 max-w-xl">
+                        <p className="text-white/70 text-base sm:text-lg md:text-xl leading-relaxed mb-8 sm:mb-12 max-w-xl">
                             Premium construction and interior design solutions for homes, offices, and commercial developments across the USA and Europe.
                         </p>
 
                         {/* CTAs */}
-                        <div className="flex flex-col sm:flex-row items-start gap-5">
+                        <div className="flex flex-col sm:flex-row items-start gap-4">
                             <Link
                                 href="/projects"
-                                className="group relative inline-flex items-center gap-3 bg-secondary text-primary px-8 py-4 font-heading font-semibold text-sm tracking-wide overflow-hidden transition-all duration-300 hover:bg-white"
+                                className="group relative inline-flex items-center gap-3 bg-secondary text-primary px-6 sm:px-8 py-3 sm:py-4 font-heading font-semibold text-sm tracking-wide overflow-hidden transition-all duration-300 hover:bg-white"
                             >
                                 View Our Projects
                                 <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
                             </Link>
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center gap-3 text-white/80 hover:text-secondary text-sm font-medium tracking-widest uppercase border-b border-white/20 hover:border-secondary pb-1 transition-all duration-300 mt-1"
+                                className="inline-flex items-center gap-3 text-white/80 hover:text-secondary text-sm font-medium tracking-widest uppercase border-b border-white/20 hover:border-secondary pb-1 transition-all duration-300 sm:mt-1"
                             >
                                 Request Consultation
                             </Link>
