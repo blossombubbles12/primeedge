@@ -6,6 +6,7 @@ const companyLinks = [
     { label: "About Us",  href: "/about" },
     { label: "Our Team",  href: "/team" },
     { label: "Services",  href: "/services" },
+    { label: "Gallery",   href: "/gallery" },
     { label: "Blog",      href: "/blog" },
     { label: "Contact",   href: "/contact-us" },
 ];

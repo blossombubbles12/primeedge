@@ -1,15 +1,8 @@
 "use server";
 
 import { sql } from "@/lib/db";
-import { v2 as cloudinary } from "cloudinary";
+import { generateUploadSignature } from "@/lib/cloudinary-server";
 import { revalidatePath } from "next/cache";
-
-// Configure Cloudinary
-cloudinary.config({
-    cloud_name: process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME,
-    api_key: process.env.NEXT_PUBLIC_CLOUDINARY_API_KEY,
-    api_secret: process.env.CLOUDINARY_API_SECRET,
-});
 
 // Helper to initialize the tables if they don't exist
 async function ensureTablesExist() {
@@ -62,18 +55,7 @@ async function ensureTablesExist() {
 
 // Generate Cloudinary signature for secure uploads
 export async function getCloudinarySignature() {
-    const timestamp = Math.round(new Date().getTime() / 1000);
-    const folder = "ogedecor";
-
-    const signature = cloudinary.utils.api_sign_request(
-        {
-            timestamp,
-            folder,
-        },
-        process.env.CLOUDINARY_API_SECRET!
-    );
-
-    return { signature, timestamp, folder };
+    return generateUploadSignature();
 }
 
 // Create a new project

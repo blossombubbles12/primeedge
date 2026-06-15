@@ -134,6 +134,7 @@ export default function NavBar() {
                             </AnimatePresence>
                         </div>
 
+        <Link href="/gallery"   className="nav-link">Gallery</Link>
                         <Link href="/blog"       className="nav-link">Blog</Link>
                         <Link href="/contact-us" className="nav-link">Contact</Link>                    </nav>
 
@@ -220,6 +221,7 @@ export default function NavBar() {
                                 </AnimatePresence>
                             </div>
 
+                            <Link href="/gallery"    onClick={() => setMobileOpen(false)} className="mobile-link">Gallery</Link>
                             <Link href="/blog"       onClick={() => setMobileOpen(false)} className="mobile-link">Blog</Link>
                             <Link href="/contact-us" onClick={() => setMobileOpen(false)} className="mobile-link">Contact</Link>
                         </div>

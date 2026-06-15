@@ -115,7 +115,7 @@ export default function AdminUploadPage() {
             <div className="container mx-auto max-w-4xl">
                 <div className="mb-12">
                     <h1 className="text-4xl md:text-5xl font-serif text-gold mb-4">Upload Project</h1>
-                    <p className="text-white/60">Add a new project to the OgeDecor portfolio</p>
+                    <p className="text-white/60">Add a new project to the Prime Edge portfolio</p>
                 </div>
 
                 <form onSubmit={handleSubmit} className="space-y-8">
