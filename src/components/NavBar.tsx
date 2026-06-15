@@ -166,15 +166,17 @@ export default function NavBar() {
 
                             {/* About accordion */}
                             <div>
-                                <button onClick={() => setMobileAboutOpen(p => !p)} className="mobile-link w-full flex items-center justify-between">
+                                <button onClick={() => setMobileAboutOpen(p => !p)} className="mobile-link">
                                     About <ChevronDown size={16} className={`transition-transform ${mobileAboutOpen ? "rotate-180" : ""}`} />
                                 </button>
                                 <AnimatePresence>
                                     {mobileAboutOpen && (
-                                        <motion.div initial={{ height: 0 }} animate={{ height: "auto" }} exit={{ height: 0 }} className="overflow-hidden pl-4 border-l-2 border-secondary/20 ml-4">
+                                        <motion.div initial={{ height: 0 }} animate={{ height: "auto" }} exit={{ height: 0 }} className="overflow-hidden">
+                                            <div className="pl-4 ml-4 border-l-2 border-secondary/20 py-2 mb-2">
                                             {ABOUT_LINKS.map(l => (
                                                 <Link key={l.href} href={l.href} onClick={() => setMobileOpen(false)} className="mobile-link-sm">{l.label}</Link>
                                             ))}
+                                            </div>
                                         </motion.div>
                                     )}
                                 </AnimatePresence>
@@ -182,16 +184,18 @@ export default function NavBar() {
 
                             {/* Services accordion */}
                             <div>
-                                <button onClick={() => setMobileServicesOpen(p => !p)} className="mobile-link w-full flex items-center justify-between">
+                                <button onClick={() => setMobileServicesOpen(p => !p)} className="mobile-link">
                                     Services <ChevronDown size={16} className={`transition-transform ${mobileServicesOpen ? "rotate-180" : ""}`} />
                                 </button>
                                 <AnimatePresence>
                                     {mobileServicesOpen && (
-                                        <motion.div initial={{ height: 0 }} animate={{ height: "auto" }} exit={{ height: 0 }} className="overflow-hidden pl-4 border-l-2 border-secondary/20 ml-4">
+                                        <motion.div initial={{ height: 0 }} animate={{ height: "auto" }} exit={{ height: 0 }} className="overflow-hidden">
+                                            <div className="pl-3 ml-2 border-l-2 border-secondary/25 py-1 mb-1">
                                             <Link href="/services" onClick={() => setMobileOpen(false)} className="mobile-link-sm text-secondary font-semibold">All Services</Link>
                                             {SERVICES.map(s => (
                                                 <Link key={s.slug} href={`/services/${s.slug}`} onClick={() => setMobileOpen(false)} className="mobile-link-sm">{s.title}</Link>
                                             ))}
+                                            </div>
                                         </motion.div>
                                     )}
                                 </AnimatePresence>
@@ -199,20 +203,24 @@ export default function NavBar() {
 
                             {/* Projects accordion */}
                             <div>
-                                <button onClick={() => setMobileProjectsOpen(p => !p)} className="mobile-link w-full flex items-center justify-between">
+                                <button onClick={() => setMobileProjectsOpen(p => !p)} className="mobile-link">
                                     Projects <ChevronDown size={16} className={`transition-transform ${mobileProjectsOpen ? "rotate-180" : ""}`} />
                                 </button>
                                 <AnimatePresence>
                                     {mobileProjectsOpen && (
-                                        <motion.div initial={{ height: 0 }} animate={{ height: "auto" }} exit={{ height: 0 }} className="overflow-hidden pl-4 border-l-2 border-secondary/20 ml-4">
+                                        <motion.div initial={{ height: 0 }} animate={{ height: "auto" }} exit={{ height: 0 }} className="overflow-hidden">
+                                            <div className="pl-3 ml-2 border-l-2 border-secondary/25 py-1 mb-1">
                                             <Link href="/projects" onClick={() => setMobileOpen(false)} className="mobile-link-sm text-secondary font-semibold">All Projects</Link>
                                             {CATEGORIES.map(cat => (
                                                 <Link key={cat} href={`/projects?category=${encodeURIComponent(cat)}`} onClick={() => setMobileOpen(false)} className="mobile-link-sm">{cat}</Link>
                                             ))}
+                                            </div>
                                         </motion.div>
                                     )}
                                 </AnimatePresence>
-                            </div>                            <Link href="/blog"       onClick={() => setMobileOpen(false)} className="mobile-link">Blog</Link>
+                            </div>
+
+                            <Link href="/blog"       onClick={() => setMobileOpen(false)} className="mobile-link">Blog</Link>
                             <Link href="/contact-us" onClick={() => setMobileOpen(false)} className="mobile-link">Contact</Link>
                         </div>
 
@@ -229,9 +237,9 @@ export default function NavBar() {
             <style jsx global>{`
                 .nav-link{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.18em;color:#1F2937;transition:color .2s}
                 .nav-link:hover{color:#C9A227}
-                .mobile-link{display:block;padding:1rem 0;font-size:1.4rem;font-weight:700;color:#1F2937;border-bottom:1px solid rgba(31,41,55,.06);transition:color .2s}
+                .mobile-link{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0;font-size:1rem;font-weight:600;color:#1F2937;border-bottom:1px solid rgba(31,41,55,.07);transition:color .2s;width:100%;text-align:left;background:none;border-left:none;border-right:none;border-top:none;cursor:pointer}
                 .mobile-link:hover{color:#C9A227}
-                .mobile-link-sm{display:block;padding:.6rem 0;font-size:.875rem;color:rgba(31,41,55,.65);transition:color .2s}
+                .mobile-link-sm{display:block;padding:.55rem 0;font-size:.82rem;color:rgba(31,41,55,.6);transition:color .2s;line-height:1.4}
                 .mobile-link-sm:hover{color:#C9A227}
             `}</style>
         </>
