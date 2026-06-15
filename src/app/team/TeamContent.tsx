@@ -35,9 +35,15 @@ const board = [
 
 const leadership = [
     {
+        name: "Randolph Wayne Flowers",
+        role: "Founder & Chief Executive Officer",
+        bio: "Randolph Wayne Flowers is the visionary founder and CEO of Prime Edge Interiors & Construction. With over 20 years of experience in construction and interior design, he leads the company's overall strategy and operations. His commitment to excellence and innovation drives Prime Edge's mission to deliver premium spaces.",
+        initials: "RWF",
+    },
+    {
         name: "James O. Whitfield",
-        role: "Chief Executive Officer",
-        bio: "James leads Prime Edge's overall strategy and operations, with a track record of scaling construction firms from regional players to national leaders. He holds an MBA from Wharton and a BSc in Civil Engineering.",
+        role: "Chief Operating Officer",
+        bio: "James leads Prime Edge's operations with a track record of scaling construction firms from regional players to national leaders. He holds an MBA from Wharton and a BSc in Civil Engineering.",
         initials: "JW",
     },
     {

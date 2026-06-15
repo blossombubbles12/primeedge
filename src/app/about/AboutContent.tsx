@@ -28,6 +28,13 @@ const coreValues = [
     },
 ];
 
+const ceo = {
+    name: "Randolph Wayne Flowers",
+    role: "Founder & Chief Executive Officer",
+    bio: "Randolph Wayne Flowers is the visionary founder and CEO of Prime Edge Interiors & Construction. With over 20 years of experience in the construction and interior design industry, Randolph has led the company from its inception to become a trusted name in premium construction and design. His commitment to excellence, integrity, and innovative solutions drives Prime Edge's mission to transform spaces and exceed client expectations. Randolph's leadership philosophy centers on building lasting relationships, maintaining the highest quality standards, and fostering a culture of continuous improvement.",
+    image: "/public/ceo-about-us.jpg",
+};
+
 const teamMembers = [
     {
         name: "James Mitchell", role: "Lead Architect",
@@ -180,6 +187,26 @@ export default function AboutContent() {
                             </div>
                         </motion.div>
                     ))}
+                </div>
+            </section>
+
+            {/* CEO Section */}
+            <section className="container mx-auto py-20 mb-24">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
+                        <div className="flex items-center gap-3 mb-6">
+                            <div className="w-8 h-[2px] bg-secondary" />
+                            <span className="text-secondary text-xs font-medium tracking-[0.3em] uppercase">Our Leader</span>
+                        </div>
+                        <h3 className="text-3xl md:text-4xl font-heading font-bold text-primary mb-3">{ceo.name}</h3>
+                        <p className="text-secondary font-semibold mb-5">{ceo.role}</p>
+                        <p className="text-text/70 leading-relaxed">{ceo.bio}</p>
+                    </motion.div>
+                    <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
+                        <div className="relative h-[450px] overflow-hidden rounded-lg shadow-xl">
+                            <img src={ceo.image} alt={ceo.name} className="w-full h-full object-cover" />
+                        </div>
+                    </motion.div>
                 </div>
             </section>
 
