@@ -51,7 +51,7 @@ export default function Hero() {
 
                         {/* Subheadline */}
                         <p className="text-white/70 text-lg md:text-xl leading-relaxed mb-12 max-w-xl">
-                            Premium construction and interior design solutions for homes, offices, and commercial developments across Nigeria.
+                            Premium construction and interior design solutions for homes, offices, and commercial developments across the USA and Europe.
                         </p>
 
                         {/* CTAs */}

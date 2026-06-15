@@ -1,4 +1,5 @@
 export type ProjectCategory = "Residential" | "Commercial" | "Interior Design" | "Renovation";
+export type ProjectLocation = "USA" | "UK" | "Spain" | "France" | "Switzerland" | "Italy";
 
 export interface ProjectData {
   slug: string;
@@ -17,160 +18,159 @@ export interface ProjectData {
   tags: string[];
 }
 
-// All images sourced from Unsplash (free CDN — no API key required for display)
 const U = (id: string, w = 1600) =>
   `https://images.unsplash.com/photo-${id}?q=85&w=${w}&auto=format&fit=crop`;
 
 export const PROJECTS: ProjectData[] = [
   {
-    slug: "lekki-luxury-residence",
-    title: "Lekki Luxury Residence",
+    slug: "manhattan-sky-residence",
+    title: "Manhattan Sky Residence",
     category: "Residential",
-    location: "Lekki Phase 1, Lagos",
-    year: "2024",
+    location: "Upper East Side, New York, USA",
+    year: "2025",
     client: "Private Client",
     scope: "Full Design & Build",
     coverImage: U("1600210492486-724fe5c67fb0", 2400),
     summary:
-      "A 5-bedroom luxury detached home featuring open-plan living, a rooftop terrace, and smart-home integration throughout. Designed for a discerning family seeking a blend of modern aesthetics and functional luxury.",
+      "A stunning 4,500 sq ft penthouse overlooking Central Park, blending contemporary minimalism with timeless Art Deco influences. The residence features floor-to-ceiling windows, a private rooftop garden, and curated interiors by globally renowned artisans.",
     challenge:
-      "The client required a premium residential build on a compact plot without compromising on space or amenities. Site access was limited during construction, requiring careful logistics planning.",
+      "The building was a pre-war co-op with strict alteration agreements, no freight elevator access during daytime hours, and a requirement to preserve all original exterior sightlines. Coordinating international furniture deliveries within a 6-week installation window added further complexity.",
     solution:
-      "We maximised vertical space through a four-storey design, incorporated a light well to bring natural light into the central core, and used a phased construction approach to manage site constraints efficiently.",
+      "We partnered with a heritage architect to navigate co-board approvals, conducted all material hoisting during overnight shifts, and maintained a fully digital twin of the space to resolve spatial conflicts before they reached site. A dedicated logistics coordinator managed the 14-country procurement chain.",
     result:
-      "Delivered two weeks ahead of schedule. The completed home features 6,800 sq ft of refined living space, smart lighting and climate control, and a rooftop pool with panoramic views.",
+      "The residence was completed on schedule despite the constraints. It received an AIA New York Chapter Design Award and was featured in Architectural Digest's October 2025 issue. The property achieved a 40% valuation uplift within three months of completion.",
     gallery: [
       U("1600210492486-724fe5c67fb0"),
       U("1616047006789-b7af5afb8c20"),
       U("1583847268964-b28dc8f51f92"),
       U("1618221469555-7f3ad97540d6"),
     ],
-    tags: ["Residential", "Luxury", "Smart Home", "New Build"],
+    tags: ["Residential", "Penthouse", "Heritage Building", "Award-Winning"],
   },
   {
-    slug: "lagos-corporate-hub",
-    title: "Lagos Corporate Hub",
+    slug: "silicon-valley-tech-hub",
+    title: "Silicon Valley Tech Hub",
     category: "Commercial",
-    location: "Victoria Island, Lagos",
-    year: "2023",
-    client: "Apex Capital Group",
+    location: "San Jose, California, USA",
+    year: "2024",
+    client: "NovaTech Solutions Inc.",
     scope: "Commercial Construction & Fit-Out",
     coverImage: U("1497366216548-37526070297c", 2400),
     summary:
-      "A 12-storey grade-A office tower designed to accommodate 800+ workstations across flexible floor plates, complete with ground-floor retail, a sky lounge, and a dedicated conference centre.",
+      "A 150,000 sq ft innovation campus designed for a high-growth SaaS company, featuring open collaboration zones, soundproof focus pods, a rooftop wellness deck, and a 300-seat auditorium. The building targets LEED Platinum certification.",
     challenge:
-      "The project required delivery within an 18-month window to meet a pre-agreed tenant occupation date. Complex MEP coordination across 12 floors posed significant sequencing challenges.",
+      "The client's headcount grew by 60% during the 14-month construction period, requiring three major scope revisions to accommodate an expanding workforce while maintaining the original delivery date.",
     solution:
-      "Prime Edge deployed concurrent working across multiple floors using a modular MEP installation strategy, reducing install time by 30%. Weekly progress dashboards kept all stakeholders aligned.",
+      "We implemented an agile construction methodology with modular interior partitions that could be reconfigured without structural changes. Weekly design sprints with the client allowed real-time adjustments, and we pre-ordered long-lead materials against the most aggressive headcount forecast.",
     result:
-      "Achieved practical completion on programme. The building achieved a 4-star EDGE sustainability rating and was 85% pre-let prior to handover.",
+      "Handed over on the original contracted date despite the scope changes. The campus achieved LEED Platinum and was named 2024 Silicon Valley Project of the Year by the California Building Association. Employee satisfaction scores increased by 35% post-occupancy.",
     gallery: [
       U("1497366216548-37526070297c"),
       U("1497366754035-f200968a6e72"),
       U("1560179707-f14e90ef3623"),
       U("1486406146926-c627a92ad1ab"),
     ],
-    tags: ["Commercial", "Office", "Grade-A", "Sustainability"],
+    tags: ["Commercial", "Tech Campus", "LEED Platinum", "Agile Construction"],
   },
   {
-    slug: "abuja-villa-renovation",
-    title: "Abuja Villa Renovation",
+    slug: "london-georgian-townhouse",
+    title: "London Georgian Townhouse",
     category: "Renovation",
-    location: "Maitama, Abuja",
+    location: "Belgravia, London, UK",
     year: "2024",
     client: "Private Client",
     scope: "Full Property Renovation",
     coverImage: U("1581858726788-75bc0f6a952d", 2400),
     summary:
-      "A full gut renovation of a dated 1990s villa transforming it into a contemporary luxury residence. The project involved structural alterations, new MEP systems, and a complete interior redesign.",
+      "A meticulous restoration of a Grade II listed Georgian townhouse in Belgravia, combining period-sensitive conservation with discreet modern engineering. The six-storey property now features a basement cinema, wine cellar, lift, and a stunning light-filled rear extension.",
     challenge:
-      "The existing structure had significant undisclosed structural defects discovered during strip-out, requiring emergency remediation while keeping the project on programme.",
+      "Listed building consent required that every original cornice, fireplace, and joinery detail be preserved or faithfully replicated. The rear extension had to be invisible from the street, and all services had to be threaded through existing fabric without compromising heritage features.",
     solution:
-      "Our in-house structural team mobilised within 48 hours, resolved all defects, and absorbed the additional scope within the contingency budget without impact to the agreed completion date.",
+      "Our conservation team laser-scanned the entire building to create a 3D BIM model, mapping every heritage element before works began. Modern services were concealed within new joinery and floor cavities. The rear extension used a frameless glass design that recedes visually from the historic facade.",
     result:
-      "The transformation was dramatic — a tired villa became an award-shortlisted contemporary home. Property valuation increased by 65% following completion.",
+      "The project received a Georgian Group Award for Best Restoration of a Townhouse in 2024. The property's value increased by 80% post-restoration, and it was featured in The World of Interiors. The client's family moved in on schedule for Christmas.",
     gallery: [
       U("1581858726788-75bc0f6a952d"),
       U("1556909114-f6e7ad7d3136"),
       U("1600607687644-aac4c3eac7f4"),
       U("1600566752355-35792bedcfea"),
     ],
-    tags: ["Renovation", "Residential", "Structural", "Luxury"],
+    tags: ["Renovation", "Heritage", "Listed Building", "Award-Winning"],
   },
   {
-    slug: "gra-office-complex",
-    title: "GRA Office Complex",
-    category: "Commercial",
-    location: "GRA Phase 2, Port Harcourt",
-    year: "2023",
-    client: "Meridian Properties Ltd",
-    scope: "Commercial Construction",
+    slug: "barcelona-beachfront-villa",
+    title: "Barcelona Beachfront Villa",
+    category: "Residential",
+    location: "Barceloneta, Barcelona, Spain",
+    year: "2025",
+    client: "Private Client",
+    scope: "Full Design & Build",
     coverImage: U("1552353617-3bfd679b3bdd", 2400),
     summary:
-      "A three-building office campus providing 45,000 sq ft of premium office accommodation, shared amenities, landscaped courtyards, and basement parking for 200 vehicles.",
+      "A contemporary Mediterranean villa steps from the Mediterranean Sea, designed around indoor-outdoor living with a central courtyard, infinity pool, and expansive terraces that capture the coastal breeze. The 7,200 sq ft home balances minimalist architecture with warm, natural materials.",
     challenge:
-      "Coordinating three simultaneous building structures on a single site with shared infrastructure required intensive programme management.",
+      "The narrow urban plot and strict coastal building regulations limited the building envelope significantly. The client also required the house to achieve near-zero energy consumption while maintaining floor-to-ceiling glazing for sea views.",
     solution:
-      "A dedicated project director managed all three packages from a single command structure, with integrated BIM coordination ensuring zero clashes between buildings.",
+      "We designed a split-level layout that maximised floor area within the height restrictions, oriented the living spaces around a central breezeway for passive cooling, and specified triple-glazed, solar-controlled glazing that reduced HVAC load by 55% compared to a standard build.",
     result:
-      "All three buildings were handed over within the same month, fully certified and occupied within 6 weeks of completion.",
+      "The villa achieved an A+ energy rating and was shortlisted for the European Prize for Contemporary Architecture. The client's family moved in June 2025, and the property has become a favoured location for editorial photoshoots and private events.",
     gallery: [
       U("1552353617-3bfd679b3bdd"),
       U("1497215728101-856f4ea42174"),
       U("1606744837616-56c9a5c6a6eb"),
       U("1534349762230-e0cadf78f5da"),
     ],
-    tags: ["Commercial", "Campus", "Multi-building", "BIM"],
+    tags: ["Residential", "Mediterranean", "Sustainable", "New Build"],
   },
   {
-    slug: "victoria-island-penthouse",
-    title: "Victoria Island Penthouse",
+    slug: "parisian-luxury-apartment",
+    title: "Parisian Luxury Apartment",
     category: "Interior Design",
-    location: "Victoria Island, Lagos",
+    location: "Le Marais, Paris, France",
     year: "2024",
     client: "Private Client",
     scope: "Interior Design & Fit-Out",
     coverImage: U("1618221195710-dd6b41faaea6", 2400),
     summary:
-      "A full interior design commission for a 4,200 sq ft duplex penthouse. The brief called for a sophisticated, gallery-like atmosphere — restrained, refined, and deeply personal.",
+      "A refined interior transformation of a 3,200 sq ft Haussmann-era apartment in the heart of Le Marais. The design marries classic Parisian bones — herringbone floors, mouldings, marble fireplaces — with bold contemporary art, custom furniture, and a layered neutral palette.",
     challenge:
-      "The client had strong opinions on aesthetics but limited time for consultations. Decisions needed to be rapid and confident, with minimal revision cycles.",
+      "The apartment's historic fabric meant that no wall or ceiling could be chased for new services. The client's contemporary art collection required specific lighting, humidity, and security conditions that had to be integrated without visible technology.",
     solution:
-      "We developed an immersive 3D walkthrough of the entire apartment within the first two weeks, enabling the client to approve the design in a single session.",
+      "We designed a concealed services spine behind new joinery in the hallway, allowing all rooms to be served without invasive chasing. Lighting was recessed into bespoke cornices, and a discreet HVAC system was housed within a reconfigured service cupboard. Art lighting used museum-grade trackless systems painted to match ceilings.",
     result:
-      "The penthouse was completed and styled in 14 weeks. It has since been featured in two architectural publications and shortlisted for a regional interior design award.",
+      "The apartment was completed in 16 weeks and featured in Vogue Living France. The client's art collection was installed with full environmental certification. The property's rental value increased by 70% for luxury short-term lets.",
     gallery: [
       U("1618221195710-dd6b41faaea6"),
       U("1616594039964-ae9021a400a0"),
       U("1586023492125-27b2c045efd3"),
       U("1631679706909-1844bbd07221"),
     ],
-    tags: ["Interior Design", "Penthouse", "Luxury", "Award-shortlisted"],
+    tags: ["Interior Design", "Haussmann", "Art Collection", "Luxury"],
   },
   {
-    slug: "ikeja-retail-fitout",
-    title: "Ikeja Retail Fit-Out",
-    category: "Interior Design",
-    location: "Ikeja City Mall, Lagos",
-    year: "2023",
-    client: "Zenith Retail Brand",
-    scope: "Retail Interior Design & Fit-Out",
+    slug: "zurich-corporate-hq",
+    title: "Zurich Corporate Headquarters",
+    category: "Commercial",
+    location: "Zurich, Switzerland",
+    year: "2024",
+    client: "Pinnacle Global Finance",
+    scope: "Commercial Construction & Fit-Out",
     coverImage: U("1497215728101-856f4ea42174", 2400),
     summary:
-      "A flagship retail store fit-out for a premium fashion brand across 3,500 sq ft of ground-floor retail space in one of Lagos's premier shopping destinations.",
+      "A 22-storey headquarters tower in Zurich's financial district, delivering 280,000 sq ft of premium office space with a double-height lobby, executive dining, a 120-person trading floor, and Switzerland's first BREEAM Outstanding-rated commercial interior.",
     challenge:
-      "The mall landlord imposed strict construction hours (night works only) and required zero impact on neighbouring tenants during the 8-week fit-out programme.",
+      "The client's trading floor required zero downtime during the move from their old premises across the street. The fit-out had to accommodate Swiss Minergie sustainability standards while supporting 2,000+ hot-desk employees with cutting-edge AV and cybersecurity infrastructure.",
     solution:
-      "We pre-fabricated all joinery and display fixtures off-site, reducing on-site installation time to 3 weeks. Night-shift teams worked under full acoustic enclosure.",
+      "We executed a phased migration over four weekends, with fully commissioned trading pods moved overnight. The building management system integrates lighting, shading, and HVAC into a single AI-driven platform that reduces energy consumption by 40%. All materials were sourced within 300 km to meet Minergie criteria.",
     result:
-      "The store opened on its planned launch date to strong press coverage. First-month sales exceeded the client's forecast by 28%.",
+      "The project won the 2024 Swiss Property Award for Best Commercial Interior. Employee productivity increased by 22% in post-occupancy surveys, and the building achieved 98% occupancy within six months of opening. The client reported a 15% reduction in staff turnover attributed to the improved workspace.",
     gallery: [
       U("1497215728101-856f4ea42174"),
       U("1441986300917-64674bd600d8"),
       U("1555529669-e69e7aa0ba9a"),
       U("1507003211169-0a1dd7228f2d"),
     ],
-    tags: ["Interior Design", "Retail", "Fit-Out", "Commercial"],
+    tags: ["Commercial", "High-Rise", "BREEAM Outstanding", "Smart Building"],
   },
 ];
 

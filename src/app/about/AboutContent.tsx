@@ -29,10 +29,10 @@ const coreValues = [
 ];
 
 const teamMembers = [
-    { name: "Emmanuel Adeyemi", role: "Lead Architect" },
-    { name: "Chisom Okafor", role: "Senior Interior Designer" },
-    { name: "David Nwosu", role: "Project Manager" },
-    { name: "Amaka Eze", role: "Site Supervisor" },
+    { name: "James Mitchell", role: "Lead Architect" },
+    { name: "Sofia Laurent", role: "Senior Interior Designer" },
+    { name: "Marcus Webb", role: "Project Manager" },
+    { name: "Hannah Bauer", role: "Site Supervisor" },
 ];
 
 export default function AboutContent() {
@@ -111,7 +111,7 @@ export default function AboutContent() {
                             <h2 className="text-2xl font-heading font-bold text-primary">Our Vision</h2>
                         </div>
                         <p className="text-text/70 leading-relaxed">
-                            To become a leading construction and interior design company recognised for excellence, innovation, and integrity across every project we deliver — setting the benchmark for premium spaces in Nigeria and beyond.
+                            To become a leading construction and interior design company recognised for excellence, innovation, and integrity across every project we deliver — setting the benchmark for premium spaces across the globe.
                         </p>
                     </motion.div>
                 </div>

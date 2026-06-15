@@ -7,10 +7,10 @@ import { getProjects } from "@/app/actions";
 import { useEffect, useState } from "react";
 
 const mockProjects = [
-    { id: "lekki-luxury-residence", title: "Lekki Luxury Residence", category: "Residential", location: "Lekki, Lagos",       media: [{ url: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1400&auto=format&fit=crop" }] },
-    { id: "lagos-corporate-hub",    title: "Lagos Corporate Hub",    category: "Commercial",  location: "Victoria Island",    media: [{ url: "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1400&auto=format&fit=crop" }] },
-    { id: "abuja-villa-renovation", title: "Abuja Villa Renovation", category: "Renovation",  location: "Maitama, Abuja",     media: [{ url: "https://images.unsplash.com/photo-1565538810643-b5bdb714032a?q=80&w=1400&auto=format&fit=crop" }] },
-    { id: "gra-office-complex",     title: "GRA Office Complex",     category: "Commercial",  location: "Port Harcourt",      media: [{ url: "https://images.unsplash.com/photo-1552353617-3bfd679b3bdd?q=80&w=1400&auto=format&fit=crop" }] },
+    { id: "manhattan-sky-residence",   title: "Manhattan Sky Residence",     category: "Residential", location: "New York, USA",      media: [{ url: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1400&auto=format&fit=crop" }] },
+    { id: "silicon-valley-tech-hub",   title: "Silicon Valley Tech Hub",     category: "Commercial",  location: "San Jose, USA",      media: [{ url: "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1400&auto=format&fit=crop" }] },
+    { id: "london-georgian-townhouse", title: "London Georgian Townhouse",   category: "Renovation",  location: "London, UK",         media: [{ url: "https://images.unsplash.com/photo-1565538810643-b5bdb714032a?q=80&w=1400&auto=format&fit=crop" }] },
+    { id: "barcelona-beachfront-villa",title: "Barcelona Beachfront Villa",  category: "Residential", location: "Barcelona, Spain",   media: [{ url: "https://images.unsplash.com/photo-1552353617-3bfd679b3bdd?q=80&w=1400&auto=format&fit=crop" }] },
 ];
 
 export default function FeaturedProjects() {

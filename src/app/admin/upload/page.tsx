@@ -131,7 +131,7 @@ export default function AdminUploadPage() {
                                 value={formData.title}
                                 onChange={(e) => setFormData({ ...formData, title: e.target.value })}
                                 className="w-full bg-white/5 border border-white/20 px-4 py-3 text-sand focus:border-gold focus:outline-none transition-colors"
-                                placeholder="e.g., The Neo-Lagos Penthouse"
+                                placeholder="e.g., The Manhattan Penthouse"
                             />
                         </div>
 

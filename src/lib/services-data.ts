@@ -137,7 +137,7 @@ export const SERVICES: ServiceData[] = [
     ],
     faqs: [
       { q: "What types of commercial projects do you take on?", a: "Offices, retail, hospitality, healthcare, education, industrial, and mixed-use developments." },
-      { q: "Do you work outside Lagos?", a: "Yes. We operate across Nigeria and can discuss international projects on request." },
+      { q: "Do you work internationally?", a: "Yes. We operate across the USA and Europe and can discuss international projects on request." },
       { q: "Can you work within an occupied building?", a: "Yes. We have extensive experience delivering phased works in live environments." },
     ],
     related: ["project-management", "interior-design"],
@@ -159,7 +159,7 @@ export const SERVICES: ServiceData[] = [
       "External facade & landscaping upgrades",
     ],
     benefits: [
-      { title: "Maximum ROI", desc: "Strategic renovations deliver the highest return on every naira invested." },
+      { title: "Maximum ROI", desc: "Strategic renovations deliver the highest return on every dollar invested." },
       { title: "Minimal Disruption", desc: "Phased work plans reduce the impact on residents or occupants." },
       { title: "Like-New Quality", desc: "Premium finishes and materials make renovated spaces indistinguishable from new builds." },
       { title: "Structural Expertise", desc: "Our engineers assess and resolve hidden structural issues before they become problems." },
