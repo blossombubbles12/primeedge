@@ -20,10 +20,10 @@ const leadership = [
         initials: "JW",
     },
     {
-        name: "Sandra K. Ellis",
-        role: "Chief Operating Officer",
-        bio: "Sandra oversees day-to-day project delivery across all divisions. Her operations background spans large-scale government contracts and luxury residential builds in Texas, Florida, and New York.",
-        initials: "SE",
+        name: "Peter Clark",
+        role: "Team Coordinator",
+        bio: "Peter coordinates cross-functional teams and ensures seamless communication across Prime Edge's projects. With a strong background in team management and logistics, he keeps all operations running smoothly.",
+        initials: "PC",
     },
     {
         name: "Marcus T. Greene",
